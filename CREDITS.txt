@@ -1,0 +1,56 @@
+Звуки в игре (все — лицензия CC0 / public domain, указание автора не требуется, но приятно):
+
+Kenney.nl — Impact Sounds, Interface Sounds, RPG Audio, Sci-fi Sounds, UI Audio, Voiceover Pack
+  https://kenney.nl/assets
+
+OpenGameArt.org:
+  Female Scream 1                      https://opengameart.org/content/female-scream-1
+  Female high-pitched scream SFX       https://opengameart.org/content/female-high-pitched-scream-sfx
+  Female Hurt Grunts & Groans          https://opengameart.org/content/female-hurt-grunts-groans
+  grunts of male death and pain        https://opengameart.org/content/grunts-male-death-and-pain
+  5 Hit Sounds + Dying                 https://opengameart.org/content/5-hit-sounds-dying
+  Group giggling                       https://opengameart.org/content/group-giggling
+  Crowd Shouting/Speaking Ambience     https://opengameart.org/content/crowd-shoutingspeaking-ambience
+  High traffic road sounds (ambient)   https://opengameart.org/content/high-traffic-road-sounds
+  Rain + Long Thunder                  https://opengameart.org/content/rain-long-thunder
+  Swishes Sound Pack                   https://opengameart.org/content/swishes-sound-pack
+  Camera                               https://opengameart.org/content/camera
+
+Склейки из нескольких криков игра сама режет по тишине на отдельные звуки.
+Свои звуки (.ogg или .wav 8/16/24/32-bit) можно класть в любую папку-категорию.
+
+step_*, box_drop: Kenney Impact Sounds (CC0) https://kenney.nl/assets/impact-sounds
+
+Textures (RawTex -> /Game/Tex): ambientCG.com (CC0)
+
+Furniture models (RawModels -> /Game/Furn): Kenney Furniture Kit (CC0) https://kenney.nl/assets/furniture-kit
+
+crack: Kenney Impact Sounds (CC0) https://kenney.nl/assets/impact-sounds
+
+car_idle, car_drive, car_start, car_off, car_door_open, car_door_close, car_horn, car_crash:
+  Car Sound Effects Pack by GGBotNet (CC0) https://opengameart.org/content/car-sound-effects-pack-low-quality
+car_idle, car_drive (rumble layer): Engine sounds(2) by pauliuw (CC0) https://opengameart.org/content/engine-sounds2
+car_skid: Car tire squeal skid loop by audible-edge (Tom Haigh), submitted by qubodup (CC-BY 3.0), edited: shortened and low-passed
+  https://opengameart.org/content/car-tire-squeal-skid-loop  https://creativecommons.org/licenses/by/3.0/
+
+Bones and organs (RawModels/fx -> /Game/Fx), simplified and cut for the game:
+  BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International
+  https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html  https://creativecommons.org/licenses/by/4.0/
+
+Test Gore people (Content/Bodies, RawModels/gore -> /Game/Gore): made with MPFB 2 / MakeHuman system assets (CC0)
+  http://www.makehumancommunity.org/  The bones and organs inside them: BodyParts3D, as above, fitted to the bodies
+
+siren/siren.wav: synthesized for this game
+
+saw_flesh, saw_bone: made for this game by Tools/gore/sawsound.py
+
+shot_9mm, shot_357, shot_50, shot_762, shot_308, shot_12, shot_sup, gun_dry, gun_back, gun_home, gun_magin, gun_magout, gun_shell, magdrop, brass, shell, plate, ricochet, whizz, boom:
+  synthesized for this game
+
+Guns, workshop, range and clothes of Split Apart V (/Game/Guns, /Game/House, /Game/Gore): photographed materials from ambientCG.com (CC0) https://ambientcg.com
+  Metal009, Metal038, Plastic012A, Rubber004, Wood026, Wood066, Bricks097, Concrete036, Concrete042A, PaintedPlaster015, Planks037A, PaintedMetal004, PaintedMetal006, Rust006,
+  Tiles141, Asphalt031, Fabric031, Fabric039, Fabric063
+  The shapes of the guns are modelled for this game after photographs (Wikimedia Commons, used for measuring only)
+
+Shots of Split Apart V: cut and layered from The Free Firearm Sound Library, Still North Media (CC0)
+  https://opengameart.org/content/the-free-firearm-sound-library
